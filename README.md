@@ -29,3 +29,6 @@ The local implementation passed 11 unit tests. These are preliminary results, no
 
 ## Learning sequence
 See [study guide](docs/STUDY.md) for exercises. Next milestones: independent native-speaker dataset with train/dev/test splits, broader Turkish morphology, bilingual localization and placeholder checks, model comparison and error analysis. Current scope is command understanding, not full localization. Keyword guards are not a complete security or negation solution.
+
+## Cultural intelligence experiment
+The consent-first response layer supports explicit Turkish/US English/UK English locale, tone and response length. Optional broad region suggests a locale but never determines personality, ethnicity or dialect. Preferences do not modify intent or extracted slots and are not passed to the LLM. Eight additional offline tests have been authored; remote execution is not yet verified. See [research protocol](docs/CULTURAL_ADAPTATION.md). Regional vocabulary learning and persistent preference history remain future work.
