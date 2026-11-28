@@ -1,6 +1,63 @@
-# TÜRK-AI — Turkish Language Intelligence Engine
+# TÜRK-AI | Regional Turkish Language Intelligence
 
-Independent educational research prototype for Turkish device commands. Not affiliated with Samsung. No device actions. Developed with AI assistance for hands-on study and verification.
+**[Live research demo](https://turk-ai-language-lab.vercel.app)** · [Interview walkthrough](docs/INTERVIEW_DEMO.md) · [Data card](docs/DATA_CARD_V2.md)
+
+An independent, AI-assisted educational prototype exploring dialect-to-standard written Turkish normalization and consent-based cultural adaptation. Not affiliated with Samsung. Regional varieties are legitimate forms of Turkish, not errors; normalization targets a particular register.
+
+## v1.0 — Presentation-ready research prototype
+
+```text
+Regional utterance
+  → Unicode-aware tokenization and protected spans
+  → Explicit dictionary + learned parallel mappings
+  → Optional induced suffix transformation
+  → Candidate standard written Turkish + edit trace + ambiguity warnings
+  → Optional consent-based response style and local correction export
+```
+
+### Try the demo
+- **Nörüyon gardaş?** → Ne yapıyorsun kardeş?
+- **Odayı temizliyom.** → Odayı temizliyorum. (learned hybrid)
+- **Denizde yüzüyom.** → Denizde yüzüyorum. (experimental productive mode)
+- **Duşta çimdim.** → context cue and review warning rather than a forced translation.
+- **07:30'da gidiyom.** → 07:30'da gidiyorum.
+
+No API key or network inference. The browser learns a compact statistical transducer from 874 synthetic training pairs. It uses 108 learned lexical mappings and three induced progressive suffix rules. Experimental productive rules are disabled by default. The cultural response layer supports a small set of dialogue intents, not open-ended conversation. Text and preferences are not uploaded by the application.
+
+### Reproducible evidence
+1,108 parallel sentences: 874 train / 108 dev / 126 test. 157 explicit normalization records and 77 regional glossary entries. All parallel sentences are synthetic, with overlapping lexical families between the main splits; no human speech or independent annotations.
+
+| Method | Synthetic exact match |
+|---|---:|
+| Dictionary | 93/126 (73.8%) |
+| Learned hybrid | 123/126 (97.6%) |
+| Productive hybrid (experimental) | 125/126 (99.2%) |
+
+13/13 normalization regression checks executed successfully. A separate synthetic lexical-family ablation holds out 10 verb families (30 test examples): dictionary 0/30, learned hybrid 0/30, productive mode 30/30. The latter is evidence of productive suffix-pattern coverage only, not general dialect understanding. Full errors are in [the evaluation report](data/normalization_report_v4.json). The remaining main-test error **arayacam → arayacağım** is deliberately retained.
+
+### Run locally
+```bash
+git clone https://github.com/tilkitaha/TURK-AI.git
+cd TURK-AI
+python -m http.server 8000
+# Open http://localhost:8000/demo/
+```
+Use Node.js to reproduce the model checks:
+```bash
+node demo/test_engine.cjs
+node demo/test_normalization.cjs
+```
+Canonical corpus: `data/parallel_v4.json`; generator: `demo/build_parallel.cjs`. The browser snapshots are versioned alongside their source JSON.
+
+### Neural research extension (not executed)
+```bash
+pip install -r training/requirements.txt
+python training/train_byt5.py --epochs 2
+```
+The optional ByT5 script requires downloading pretrained weights and adequate compute. No Transformer checkpoint, live API, or neural performance is claimed. The public demo is a trained statistical/rule hybrid. Independent speaker-disjoint parallel data, human semantic-preservation judgments, more context disambiguation, and production validation remain required.
+
+### Project history
+The earlier command-understanding laboratory is retained under the secondary research section. It is not the central dialect normalization task.
 
 ## Architecture
 Turkish Unicode normalization → conservative ambiguity guard → deterministic regex rules → optional LLM fallback → structured output validation. A separate supervised character TF-IDF + logistic regression baseline enables comparison.
