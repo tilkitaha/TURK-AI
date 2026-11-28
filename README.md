@@ -56,6 +56,9 @@ python training/train_byt5.py --epochs 2
 ```
 The optional ByT5 script requires downloading pretrained weights and adequate compute. No Transformer checkpoint, live API, or neural performance is claimed. The public demo is a trained statistical/rule hybrid. Independent speaker-disjoint parallel data, human semantic-preservation judgments, more context disambiguation, and production validation remain required.
 
+### Deployment verification
+Production Vercel deployment reports READY; the live v1.0 HTML returned HTTP 200. Six scripted smoke checks against a minimal simulated DOM passed (initial render, benchmark, free text, engine mode, ambiguity and cultural response). This is not a real browser end-to-end test. The execution environment could not resolve the public hostname directly; Vercel's authenticated fetch verified the response.
+
 ### Project history
 The earlier command-understanding laboratory is retained under the secondary research section. It is not the central dialect normalization task.
 
