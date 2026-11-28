@@ -27,15 +27,6 @@
     "provenance": "synthetic_template"
   },
   {
-    "id": "cmd-4",
-    "text": "wifi aç!",
-    "intent": "wifi_on",
-    "slots": {},
-    "split": "train",
-    "family": "wifi aç",
-    "provenance": "synthetic_template"
-  },
-  {
     "id": "cmd-5",
     "text": "wi-fi aç",
     "intent": "wifi_on",
@@ -56,15 +47,6 @@
   {
     "id": "cmd-7",
     "text": "lütfen wi-fi aç",
-    "intent": "wifi_on",
-    "slots": {},
-    "split": "train",
-    "family": "wi-fi aç",
-    "provenance": "synthetic_template"
-  },
-  {
-    "id": "cmd-8",
-    "text": "wi-fi aç!",
     "intent": "wifi_on",
     "slots": {},
     "split": "train",
@@ -99,15 +81,6 @@
     "provenance": "synthetic_template"
   },
   {
-    "id": "cmd-12",
-    "text": "kablosuz ağı aç!",
-    "intent": "wifi_on",
-    "slots": {},
-    "split": "train",
-    "family": "kablosuz ağı aç",
-    "provenance": "synthetic_template"
-  },
-  {
     "id": "cmd-13",
     "text": "wifi etkinleştir",
     "intent": "wifi_on",
@@ -128,15 +101,6 @@
   {
     "id": "cmd-15",
     "text": "lütfen wifi etkinleştir",
-    "intent": "wifi_on",
-    "slots": {},
-    "split": "train",
-    "family": "wifi etkinleştir",
-    "provenance": "synthetic_template"
-  },
-  {
-    "id": "cmd-16",
-    "text": "wifi etkinleştir!",
     "intent": "wifi_on",
     "slots": {},
     "split": "train",
@@ -171,15 +135,6 @@
     "provenance": "synthetic_template"
   },
   {
-    "id": "cmd-20",
-    "text": "kablosuz ağı etkinleştir!",
-    "intent": "wifi_on",
-    "slots": {},
-    "split": "train",
-    "family": "kablosuz ağı etkinleştir",
-    "provenance": "synthetic_template"
-  },
-  {
     "id": "cmd-21",
     "text": "wifi'yi aç",
     "intent": "wifi_on",
@@ -200,15 +155,6 @@
   {
     "id": "cmd-23",
     "text": "lütfen wifi'yi aç",
-    "intent": "wifi_on",
-    "slots": {},
-    "split": "train",
-    "family": "wifi'yi aç",
-    "provenance": "synthetic_template"
-  },
-  {
-    "id": "cmd-24",
-    "text": "wifi'yi aç!",
     "intent": "wifi_on",
     "slots": {},
     "split": "train",
@@ -288,15 +234,6 @@
     "provenance": "synthetic_template"
   },
   {
-    "id": "cmd-33",
-    "text": "wifi kapat!",
-    "intent": "wifi_off",
-    "slots": {},
-    "split": "train",
-    "family": "wifi kapat",
-    "provenance": "synthetic_template"
-  },
-  {
     "id": "cmd-34",
     "text": "wi-fi kapat",
     "intent": "wifi_off",
@@ -317,15 +254,6 @@
   {
     "id": "cmd-36",
     "text": "lütfen wi-fi kapat",
-    "intent": "wifi_off",
-    "slots": {},
-    "split": "train",
-    "family": "wi-fi kapat",
-    "provenance": "synthetic_template"
-  },
-  {
-    "id": "cmd-37",
-    "text": "wi-fi kapat!",
     "intent": "wifi_off",
     "slots": {},
     "split": "train",
@@ -360,15 +288,6 @@
     "provenance": "synthetic_template"
   },
   {
-    "id": "cmd-41",
-    "text": "kablosuz ağı kapat!",
-    "intent": "wifi_off",
-    "slots": {},
-    "split": "train",
-    "family": "kablosuz ağı kapat",
-    "provenance": "synthetic_template"
-  },
-  {
     "id": "cmd-42",
     "text": "wifi devre dışı bırak",
     "intent": "wifi_off",
@@ -389,15 +308,6 @@
   {
     "id": "cmd-44",
     "text": "lütfen wifi devre dışı bırak",
-    "intent": "wifi_off",
-    "slots": {},
-    "split": "train",
-    "family": "wifi devre dışı bırak",
-    "provenance": "synthetic_template"
-  },
-  {
-    "id": "cmd-45",
-    "text": "wifi devre dışı bırak!",
     "intent": "wifi_off",
     "slots": {},
     "split": "train",
@@ -432,15 +342,6 @@
     "provenance": "synthetic_template"
   },
   {
-    "id": "cmd-49",
-    "text": "kablosuz ağı devre dışı bırak!",
-    "intent": "wifi_off",
-    "slots": {},
-    "split": "train",
-    "family": "kablosuz ağı devre dışı bırak",
-    "provenance": "synthetic_template"
-  },
-  {
     "id": "cmd-50",
     "text": "wifi'yi kapat",
     "intent": "wifi_off",
@@ -461,15 +362,6 @@
   {
     "id": "cmd-52",
     "text": "lütfen wifi'yi kapat",
-    "intent": "wifi_off",
-    "slots": {},
-    "split": "train",
-    "family": "wifi'yi kapat",
-    "provenance": "synthetic_template"
-  },
-  {
-    "id": "cmd-53",
-    "text": "wifi'yi kapat!",
     "intent": "wifi_off",
     "slots": {},
     "split": "train",
@@ -540,15 +432,6 @@
     "provenance": "synthetic_template"
   },
   {
-    "id": "cmd-61",
-    "text": "sesi aç!",
-    "intent": "volume_up",
-    "slots": {},
-    "split": "train",
-    "family": "sesi aç",
-    "provenance": "synthetic_template"
-  },
-  {
     "id": "cmd-62",
     "text": "sesi artır",
     "intent": "volume_up",
@@ -569,15 +452,6 @@
   {
     "id": "cmd-64",
     "text": "lütfen sesi artır",
-    "intent": "volume_up",
-    "slots": {},
-    "split": "train",
-    "family": "sesi artır",
-    "provenance": "synthetic_template"
-  },
-  {
-    "id": "cmd-65",
-    "text": "sesi artır!",
     "intent": "volume_up",
     "slots": {},
     "split": "train",
@@ -612,15 +486,6 @@
     "provenance": "synthetic_template"
   },
   {
-    "id": "cmd-69",
-    "text": "sesi yükselt!",
-    "intent": "volume_up",
-    "slots": {},
-    "split": "train",
-    "family": "sesi yükselt",
-    "provenance": "synthetic_template"
-  },
-  {
     "id": "cmd-70",
     "text": "ses seviyesini artır",
     "intent": "volume_up",
@@ -641,15 +506,6 @@
   {
     "id": "cmd-72",
     "text": "lütfen ses seviyesini artır",
-    "intent": "volume_up",
-    "slots": {},
-    "split": "train",
-    "family": "ses seviyesini artır",
-    "provenance": "synthetic_template"
-  },
-  {
-    "id": "cmd-73",
-    "text": "ses seviyesini artır!",
     "intent": "volume_up",
     "slots": {},
     "split": "train",
@@ -684,15 +540,6 @@
     "provenance": "synthetic_template"
   },
   {
-    "id": "cmd-77",
-    "text": "ses seviyesini yükselt!",
-    "intent": "volume_up",
-    "slots": {},
-    "split": "train",
-    "family": "ses seviyesini yükselt",
-    "provenance": "synthetic_template"
-  },
-  {
     "id": "cmd-78",
     "text": "daha yüksek ses",
     "intent": "volume_up",
@@ -713,15 +560,6 @@
   {
     "id": "cmd-80",
     "text": "lütfen daha yüksek ses",
-    "intent": "volume_up",
-    "slots": {},
-    "split": "train",
-    "family": "daha yüksek ses",
-    "provenance": "synthetic_template"
-  },
-  {
-    "id": "cmd-81",
-    "text": "daha yüksek ses!",
     "intent": "volume_up",
     "slots": {},
     "split": "train",
@@ -792,15 +630,6 @@
     "provenance": "synthetic_template"
   },
   {
-    "id": "cmd-89",
-    "text": "sesi kıs!",
-    "intent": "volume_down",
-    "slots": {},
-    "split": "train",
-    "family": "sesi kıs",
-    "provenance": "synthetic_template"
-  },
-  {
     "id": "cmd-90",
     "text": "sesi azalt",
     "intent": "volume_down",
@@ -821,15 +650,6 @@
   {
     "id": "cmd-92",
     "text": "lütfen sesi azalt",
-    "intent": "volume_down",
-    "slots": {},
-    "split": "train",
-    "family": "sesi azalt",
-    "provenance": "synthetic_template"
-  },
-  {
-    "id": "cmd-93",
-    "text": "sesi azalt!",
     "intent": "volume_down",
     "slots": {},
     "split": "train",
@@ -864,15 +684,6 @@
     "provenance": "synthetic_template"
   },
   {
-    "id": "cmd-97",
-    "text": "ses seviyesini azalt!",
-    "intent": "volume_down",
-    "slots": {},
-    "split": "train",
-    "family": "ses seviyesini azalt",
-    "provenance": "synthetic_template"
-  },
-  {
     "id": "cmd-98",
     "text": "ses seviyesini düşür",
     "intent": "volume_down",
@@ -893,15 +704,6 @@
   {
     "id": "cmd-100",
     "text": "lütfen ses seviyesini düşür",
-    "intent": "volume_down",
-    "slots": {},
-    "split": "train",
-    "family": "ses seviyesini düşür",
-    "provenance": "synthetic_template"
-  },
-  {
-    "id": "cmd-101",
-    "text": "ses seviyesini düşür!",
     "intent": "volume_down",
     "slots": {},
     "split": "train",
@@ -936,15 +738,6 @@
     "provenance": "synthetic_template"
   },
   {
-    "id": "cmd-105",
-    "text": "daha düşük ses!",
-    "intent": "volume_down",
-    "slots": {},
-    "split": "train",
-    "family": "daha düşük ses",
-    "provenance": "synthetic_template"
-  },
-  {
     "id": "cmd-106",
     "text": "sesi biraz kıs",
     "intent": "volume_down",
@@ -965,15 +758,6 @@
   {
     "id": "cmd-108",
     "text": "lütfen sesi biraz kıs",
-    "intent": "volume_down",
-    "slots": {},
-    "split": "train",
-    "family": "sesi biraz kıs",
-    "provenance": "synthetic_template"
-  },
-  {
-    "id": "cmd-109",
-    "text": "sesi biraz kıs!",
     "intent": "volume_down",
     "slots": {},
     "split": "train",
