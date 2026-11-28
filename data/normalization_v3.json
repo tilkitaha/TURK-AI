@@ -1,0 +1,1541 @@
+[
+  {
+    "id": "norm-1",
+    "form": "napıyon",
+    "target": "ne yapıyorsun",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-2",
+    "form": "napıyorsun",
+    "target": "ne yapıyorsun",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-3",
+    "form": "nörüyon",
+    "target": "ne yapıyorsun",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-4",
+    "form": "nörüyonuz",
+    "target": "ne yapıyorsunuz",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-5",
+    "form": "nedisen",
+    "target": "ne diyorsun",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-6",
+    "form": "napıcam",
+    "target": "ne yapacağım",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-7",
+    "form": "napıcaz",
+    "target": "ne yapacağız",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-8",
+    "form": "napıyom",
+    "target": "ne yapıyorum",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-9",
+    "form": "bi",
+    "target": "bir",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-10",
+    "form": "burda",
+    "target": "burada",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-11",
+    "form": "şurda",
+    "target": "şurada",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-12",
+    "form": "orda",
+    "target": "orada",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-13",
+    "form": "nerde",
+    "target": "nerede",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-14",
+    "form": "nerdesin",
+    "target": "neredesin",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-15",
+    "form": "burdayım",
+    "target": "buradayım",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-16",
+    "form": "orda mısın",
+    "target": "orada mısın",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-17",
+    "form": "şindi",
+    "target": "şimdi",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-18",
+    "form": "gardaş",
+    "target": "kardeş",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-19",
+    "form": "emmi",
+    "target": "amca",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-20",
+    "form": "zaar",
+    "target": "galiba",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": false
+  },
+  {
+    "id": "norm-21",
+    "form": "ha bire",
+    "target": "sürekli",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-22",
+    "form": "di mi",
+    "target": "değil mi",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-23",
+    "form": "de mi",
+    "target": "değil mi",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": false
+  },
+  {
+    "id": "norm-24",
+    "form": "gari",
+    "target": "artık",
+    "region": "ege",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-25",
+    "form": "gelive",
+    "target": "geliver",
+    "region": "ege",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-26",
+    "form": "haçan",
+    "target": "ne zaman",
+    "region": "karadeniz",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-27",
+    "form": "haçan gelirsun",
+    "target": "ne zaman gelirsin",
+    "region": "karadeniz",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-28",
+    "form": "ha bu",
+    "target": "bu",
+    "region": "karadeniz",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-29",
+    "form": "uşağum",
+    "target": "çocuğum",
+    "region": "karadeniz",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": false
+  },
+  {
+    "id": "norm-30",
+    "form": "ekmeknen",
+    "target": "ekmek ile",
+    "region": "karadeniz",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-31",
+    "form": "yağnan",
+    "target": "yağ ile",
+    "region": "karadeniz",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-32",
+    "form": "paraynan",
+    "target": "para ile",
+    "region": "karadeniz",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-33",
+    "form": "gelirsun",
+    "target": "gelirsin",
+    "region": "karadeniz",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-34",
+    "form": "gidersun",
+    "target": "gidersin",
+    "region": "karadeniz",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-35",
+    "form": "edersun",
+    "target": "edersin",
+    "region": "karadeniz",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-36",
+    "form": "bilirsun",
+    "target": "bilirsin",
+    "region": "karadeniz",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-37",
+    "form": "gedirem",
+    "target": "gidiyorum",
+    "region": "dogu_anadolu",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-38",
+    "form": "gelirem",
+    "target": "geliyorum",
+    "region": "dogu_anadolu",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-39",
+    "form": "gedirsen",
+    "target": "gidiyorsun",
+    "region": "dogu_anadolu",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-40",
+    "form": "geliyem",
+    "target": "geliyorum",
+    "region": "dogu_anadolu",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-41",
+    "form": "gediyem",
+    "target": "gidiyorum",
+    "region": "dogu_anadolu",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-42",
+    "form": "nedisen",
+    "target": "ne diyorsun",
+    "region": "guneydogu",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-43",
+    "form": "çimmek",
+    "target": "yıkanmak",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": false
+  },
+  {
+    "id": "norm-44",
+    "form": "çimmeye",
+    "target": "yıkanmaya",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": false
+  },
+  {
+    "id": "norm-45",
+    "form": "çimdim",
+    "target": "yıkandım",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": false
+  },
+  {
+    "id": "norm-46",
+    "form": "çimiyom",
+    "target": "yıkanıyorum",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": false
+  },
+  {
+    "id": "norm-47",
+    "form": "geliyom",
+    "target": "geliyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-48",
+    "form": "geliyon",
+    "target": "geliyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-49",
+    "form": "geliyoz",
+    "target": "geliyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-50",
+    "form": "geliyrum",
+    "target": "geliyorum",
+    "region": "karadeniz",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-51",
+    "form": "gidiyom",
+    "target": "gidiyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-52",
+    "form": "gidiyon",
+    "target": "gidiyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-53",
+    "form": "gidiyoz",
+    "target": "gidiyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-54",
+    "form": "gidiyrum",
+    "target": "gidiyorum",
+    "region": "karadeniz",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-55",
+    "form": "yapıyom",
+    "target": "yapıyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-56",
+    "form": "yapıyon",
+    "target": "yapıyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-57",
+    "form": "yapıyoz",
+    "target": "yapıyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-58",
+    "form": "yapıyrum",
+    "target": "yapıyorum",
+    "region": "karadeniz",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-59",
+    "form": "bakıyom",
+    "target": "bakıyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-60",
+    "form": "bakıyon",
+    "target": "bakıyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-61",
+    "form": "bakıyoz",
+    "target": "bakıyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-62",
+    "form": "bakıyrum",
+    "target": "bakıyorum",
+    "region": "karadeniz",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-63",
+    "form": "alıyom",
+    "target": "alıyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-64",
+    "form": "alıyon",
+    "target": "alıyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-65",
+    "form": "alıyoz",
+    "target": "alıyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-66",
+    "form": "alıyrum",
+    "target": "alıyorum",
+    "region": "karadeniz",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-67",
+    "form": "veriyom",
+    "target": "veriyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-68",
+    "form": "veriyon",
+    "target": "veriyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-69",
+    "form": "veriyoz",
+    "target": "veriyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-70",
+    "form": "veriyrum",
+    "target": "veriyorum",
+    "region": "karadeniz",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-71",
+    "form": "biliyom",
+    "target": "biliyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-72",
+    "form": "biliyon",
+    "target": "biliyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-73",
+    "form": "biliyoz",
+    "target": "biliyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-74",
+    "form": "biliyrum",
+    "target": "biliyorum",
+    "region": "karadeniz",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-75",
+    "form": "görüyom",
+    "target": "görüyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-76",
+    "form": "görüyon",
+    "target": "görüyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-77",
+    "form": "görüyoz",
+    "target": "görüyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-78",
+    "form": "görüyrum",
+    "target": "görüyorum",
+    "region": "karadeniz",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-79",
+    "form": "seviyom",
+    "target": "seviyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-80",
+    "form": "seviyon",
+    "target": "seviyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-81",
+    "form": "seviyoz",
+    "target": "seviyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-82",
+    "form": "seviyrum",
+    "target": "seviyorum",
+    "region": "karadeniz",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-83",
+    "form": "duruyom",
+    "target": "duruyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-84",
+    "form": "duruyon",
+    "target": "duruyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-85",
+    "form": "duruyoz",
+    "target": "duruyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-86",
+    "form": "duruyrum",
+    "target": "duruyorum",
+    "region": "karadeniz",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-87",
+    "form": "konuşuyom",
+    "target": "konuşuyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-88",
+    "form": "konuşuyon",
+    "target": "konuşuyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-89",
+    "form": "konuşuyoz",
+    "target": "konuşuyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-90",
+    "form": "konuşuyrum",
+    "target": "konuşuyorum",
+    "region": "karadeniz",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-91",
+    "form": "çalışıyom",
+    "target": "çalışıyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-92",
+    "form": "çalışıyon",
+    "target": "çalışıyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-93",
+    "form": "çalışıyoz",
+    "target": "çalışıyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-94",
+    "form": "çalışıyrum",
+    "target": "çalışıyorum",
+    "region": "karadeniz",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-95",
+    "form": "okuyom",
+    "target": "okuyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-96",
+    "form": "okuyon",
+    "target": "okuyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-97",
+    "form": "okuyoz",
+    "target": "okuyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-98",
+    "form": "bekliyom",
+    "target": "bekliyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-99",
+    "form": "bekliyon",
+    "target": "bekliyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-100",
+    "form": "bekliyoz",
+    "target": "bekliyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-101",
+    "form": "istiyom",
+    "target": "istiyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-102",
+    "form": "istiyon",
+    "target": "istiyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-103",
+    "form": "istiyoz",
+    "target": "istiyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-104",
+    "form": "düşünüyom",
+    "target": "düşünüyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-105",
+    "form": "düşünüyon",
+    "target": "düşünüyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-106",
+    "form": "düşünüyoz",
+    "target": "düşünüyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-107",
+    "form": "yazıyom",
+    "target": "yazıyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-108",
+    "form": "yazıyon",
+    "target": "yazıyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-109",
+    "form": "yazıyoz",
+    "target": "yazıyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-110",
+    "form": "oturuyom",
+    "target": "oturuyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-111",
+    "form": "oturuyon",
+    "target": "oturuyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-112",
+    "form": "oturuyoz",
+    "target": "oturuyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-113",
+    "form": "soruyom",
+    "target": "soruyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-114",
+    "form": "soruyon",
+    "target": "soruyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-115",
+    "form": "soruyoz",
+    "target": "soruyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-116",
+    "form": "anlatıyom",
+    "target": "anlatıyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-117",
+    "form": "anlatıyon",
+    "target": "anlatıyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-118",
+    "form": "anlatıyoz",
+    "target": "anlatıyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-119",
+    "form": "dinliyom",
+    "target": "dinliyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-120",
+    "form": "dinliyon",
+    "target": "dinliyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-121",
+    "form": "dinliyoz",
+    "target": "dinliyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-122",
+    "form": "geziyom",
+    "target": "geziyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-123",
+    "form": "geziyon",
+    "target": "geziyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-124",
+    "form": "geziyoz",
+    "target": "geziyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-125",
+    "form": "koşuyom",
+    "target": "koşuyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-126",
+    "form": "koşuyon",
+    "target": "koşuyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-127",
+    "form": "koşuyoz",
+    "target": "koşuyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-128",
+    "form": "ağlıyom",
+    "target": "ağlıyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-129",
+    "form": "ağlıyon",
+    "target": "ağlıyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-130",
+    "form": "ağlıyoz",
+    "target": "ağlıyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-131",
+    "form": "gülüyom",
+    "target": "gülüyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-132",
+    "form": "gülüyon",
+    "target": "gülüyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-133",
+    "form": "gülüyoz",
+    "target": "gülüyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-134",
+    "form": "içiyom",
+    "target": "içiyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-135",
+    "form": "içiyon",
+    "target": "içiyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-136",
+    "form": "içiyoz",
+    "target": "içiyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-137",
+    "form": "yatıyom",
+    "target": "yatıyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-138",
+    "form": "yatıyon",
+    "target": "yatıyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-139",
+    "form": "yatıyoz",
+    "target": "yatıyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-140",
+    "form": "kalkıyom",
+    "target": "kalkıyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-141",
+    "form": "kalkıyon",
+    "target": "kalkıyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-142",
+    "form": "kalkıyoz",
+    "target": "kalkıyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-143",
+    "form": "açıyom",
+    "target": "açıyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-144",
+    "form": "açıyon",
+    "target": "açıyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-145",
+    "form": "açıyoz",
+    "target": "açıyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-146",
+    "form": "kapatıyom",
+    "target": "kapatıyorum",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-147",
+    "form": "kapatıyon",
+    "target": "kapatıyorsun",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-148",
+    "form": "kapatıyoz",
+    "target": "kapatıyoruz",
+    "region": "shared",
+    "provenance": "generated_morphology",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-149",
+    "form": "gelmiyom",
+    "target": "gelmiyorum",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-150",
+    "form": "gitmiyom",
+    "target": "gitmiyorum",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-151",
+    "form": "yapmıyom",
+    "target": "yapmıyorum",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-152",
+    "form": "bilmiyom",
+    "target": "bilmiyorum",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-153",
+    "form": "istemiyom",
+    "target": "istemiyorum",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-154",
+    "form": "görmüyom",
+    "target": "görmüyorum",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-155",
+    "form": "gelmiyon",
+    "target": "gelmiyorsun",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-156",
+    "form": "gitmiyon",
+    "target": "gitmiyorsun",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-157",
+    "form": "gelicem",
+    "target": "geleceğim",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-158",
+    "form": "gidicem",
+    "target": "gideceğim",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-159",
+    "form": "yapıcam",
+    "target": "yapacağım",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-160",
+    "form": "bakıcam",
+    "target": "bakacağım",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-161",
+    "form": "alıcam",
+    "target": "alacağım",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-162",
+    "form": "vericem",
+    "target": "vereceğim",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-163",
+    "form": "gelicez",
+    "target": "geleceğiz",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-164",
+    "form": "gidicez",
+    "target": "gideceğiz",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-165",
+    "form": "yapıcaz",
+    "target": "yapacağız",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-166",
+    "form": "gelicen",
+    "target": "geleceksin",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-167",
+    "form": "gidicen",
+    "target": "gideceksin",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-168",
+    "form": "gelmiycem",
+    "target": "gelmeyeceğim",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-169",
+    "form": "gitmiycem",
+    "target": "gitmeyeceğim",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-170",
+    "form": "geliyrum",
+    "target": "geliyorum",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  },
+  {
+    "id": "norm-171",
+    "form": "gidiyrum",
+    "target": "gidiyorum",
+    "region": "shared",
+    "provenance": "authored_candidate",
+    "review": "pending",
+    "auto": true
+  }
+]
