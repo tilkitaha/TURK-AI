@@ -1,8 +1,8 @@
 # TÜRK-AI | Regional Turkish Language Intelligence
 
-**[Live research demo](https://turk-ai-language-lab.vercel.app)** · [Interview walkthrough](docs/INTERVIEW_DEMO.md) · [Data card](docs/DATA_CARD_V2.md)
+**[Live research demo](https://turk-ai-language-lab.vercel.app)** · [Data card](docs/DATA_CARD_V2.md)
 
-An independent, AI-assisted educational prototype exploring dialect-to-standard written Turkish normalization and consent-based cultural adaptation. Not affiliated with Samsung. Regional varieties are legitimate forms of Turkish, not errors; normalization targets a particular register.
+An independent, AI-assisted educational prototype exploring dialect-to-standard written Turkish normalization and consent-based cultural adaptation. Not affiliated with any commercial organization. Regional varieties are legitimate forms of Turkish, not errors; normalization targets a particular register.
 
 ## v1.0 — Presentation-ready research prototype
 
