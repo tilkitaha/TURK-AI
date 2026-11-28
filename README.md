@@ -41,7 +41,9 @@ Open `demo/index.html` after cloning the repository, or run `python -m http.serv
 
 - `data/lexicon_v2.json`: 77 records, 24 documented glosses with source links, 53 illustrative candidates awaiting review. Regions are sampling categories, not speaker-origin predictions.
 - `data/commands_v2.json`: 113 unique normalized synthetic commands (82 training, 11 development, 20 test). 24 duplicate normalized rows were removed. No human recordings or representative samples.
-- `data/report_v2.json`: executed browser-engine benchmark; 11/11 regression checks passed. Standard rules 13/20, extended rules 20/20, nearest-neighbor 17/20. The threshold 0.55 was selected on dev. Extended rules were authored with knowledge of the synthetic patterns, so the 100% coverage is not a generalization claim. No browser end-to-end test or live hosting verified yet.
+- `data/report_v2.json`: executed browser-engine benchmark; 14/14 regression checks passed. Standard rules 13/20, extended rules 20/20, nearest-neighbor 17/20. The threshold 0.55 was selected on dev. Extended rules were authored with knowledge of the synthetic patterns, so the 100% coverage is not a generalization claim. No browser end-to-end test or live hosting verified yet.
 - `demo/data.js` bundles the JSON snapshots; regenerate after dataset changes using the script below.
 
 Research background: [TDK Ağız Araştırmaları](https://agiz.tdk.gov.tr/) and [Karahan's three-group classification](https://agiz.tdk.gov.tr/tdk_arsiv_pdf/TDKAAd4c35112-72f1-4c15-929a-a934ac05f754.pdf). Independent speaker-disjoint validation remains required. The lexical glosses are short factual paraphrases; source publication does not imply a bulk redistribution license. No full source dictionary copied.
+
+Reproduce browser engine tests: `node demo/test_engine.cjs`. Rebuild browser data: `python demo/rebuild_data.py`. See [dataset card](docs/DATA_CARD_V2.md). Hosting requires separate authorization; open the local demo without waiting for deployment.
