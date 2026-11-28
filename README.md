@@ -35,3 +35,13 @@ The consent-first response layer supports explicit Turkish/US English/UK English
 
 ## Regional demo
 Run `streamlit run app.py` and choose a self-described variety and a colloquial example. Confirm the proposed normalization to compare semantic results. The interface also includes a synthetic coverage benchmark and research protocol. Run `python evaluate_regional.py` to reproduce the coverage comparison. This is a dictionary-based integration demonstration, not a trained regional classifier. Nine integration tests have been authored; execution and browser deployment are not yet verified.
+
+## Browser research laboratory v0.3
+Open `demo/index.html` after cloning the repository, or run `python -m http.server 8000` from the repository root and visit http://localhost:8000/demo/. No API key, external scripts or package installation required. The browser uses its own JS rule engine and a supervised character n-gram cosine nearest-neighbor baseline; it does not call the Python or LLM pipeline.
+
+- `data/lexicon_v2.json`: 77 records, 24 documented glosses with source links, 53 illustrative candidates awaiting review. Regions are sampling categories, not speaker-origin predictions.
+- `data/commands_v2.json`: 113 unique normalized synthetic commands (82 training, 11 development, 20 test). 24 duplicate normalized rows were removed. No human recordings or representative samples.
+- `data/report_v2.json`: executed browser-engine benchmark; 11/11 regression checks passed. Standard rules 13/20, extended rules 20/20, nearest-neighbor 17/20. The threshold 0.55 was selected on dev. Extended rules were authored with knowledge of the synthetic patterns, so the 100% coverage is not a generalization claim. No browser end-to-end test or live hosting verified yet.
+- `demo/data.js` bundles the JSON snapshots; regenerate after dataset changes using the script below.
+
+Research background: [TDK Ağız Araştırmaları](https://agiz.tdk.gov.tr/) and [Karahan's three-group classification](https://agiz.tdk.gov.tr/tdk_arsiv_pdf/TDKAAd4c35112-72f1-4c15-929a-a934ac05f754.pdf). Independent speaker-disjoint validation remains required. The lexical glosses are short factual paraphrases; source publication does not imply a bulk redistribution license. No full source dictionary copied.
