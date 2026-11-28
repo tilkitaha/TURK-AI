@@ -1,0 +1,32 @@
+{
+  "dataset": "commands_v2",
+  "scope": "synthetic held-out surface templates, not real speakers",
+  "threshold": 0.55,
+  "results": {
+    "rules": {
+      "n": 20,
+      "correct": 13,
+      "accuracy": 0.65,
+      "exactMatch": 0.65,
+      "macroF1": 0.48102139406487227
+    },
+    "regional": {
+      "n": 20,
+      "correct": 20,
+      "accuracy": 1,
+      "exactMatch": 1,
+      "macroF1": 1
+    },
+    "nearestNeighbor": {
+      "n": 20,
+      "correct": 17,
+      "accuracy": 0.85,
+      "exactMatch": 0.85,
+      "macroF1": 0.8736842105263158
+    }
+  },
+  "checks": {
+    "passed": 10,
+    "total": 11
+  }
+}
