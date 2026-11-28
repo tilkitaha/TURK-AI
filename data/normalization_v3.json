@@ -198,15 +198,6 @@
     "auto": true
   },
   {
-    "id": "norm-23",
-    "form": "de mi",
-    "target": "değil mi",
-    "region": "shared",
-    "provenance": "authored_candidate",
-    "review": "pending",
-    "auto": false
-  },
-  {
     "id": "norm-24",
     "form": "gari",
     "target": "artık",
@@ -369,15 +360,6 @@
     "auto": true
   },
   {
-    "id": "norm-42",
-    "form": "nedisen",
-    "target": "ne diyorsun",
-    "region": "guneydogu",
-    "provenance": "authored_candidate",
-    "review": "pending",
-    "auto": true
-  },
-  {
     "id": "norm-43",
     "form": "çimmek",
     "target": "yıkanmak",
@@ -441,15 +423,6 @@
     "auto": true
   },
   {
-    "id": "norm-50",
-    "form": "geliyrum",
-    "target": "geliyorum",
-    "region": "karadeniz",
-    "provenance": "generated_morphology",
-    "review": "pending",
-    "auto": true
-  },
-  {
     "id": "norm-51",
     "form": "gidiyom",
     "target": "gidiyorum",
@@ -472,15 +445,6 @@
     "form": "gidiyoz",
     "target": "gidiyoruz",
     "region": "shared",
-    "provenance": "generated_morphology",
-    "review": "pending",
-    "auto": true
-  },
-  {
-    "id": "norm-54",
-    "form": "gidiyrum",
-    "target": "gidiyorum",
-    "region": "karadeniz",
     "provenance": "generated_morphology",
     "review": "pending",
     "auto": true
@@ -513,15 +477,6 @@
     "auto": true
   },
   {
-    "id": "norm-58",
-    "form": "yapıyrum",
-    "target": "yapıyorum",
-    "region": "karadeniz",
-    "provenance": "generated_morphology",
-    "review": "pending",
-    "auto": true
-  },
-  {
     "id": "norm-59",
     "form": "bakıyom",
     "target": "bakıyorum",
@@ -544,15 +499,6 @@
     "form": "bakıyoz",
     "target": "bakıyoruz",
     "region": "shared",
-    "provenance": "generated_morphology",
-    "review": "pending",
-    "auto": true
-  },
-  {
-    "id": "norm-62",
-    "form": "bakıyrum",
-    "target": "bakıyorum",
-    "region": "karadeniz",
     "provenance": "generated_morphology",
     "review": "pending",
     "auto": true
@@ -585,15 +531,6 @@
     "auto": true
   },
   {
-    "id": "norm-66",
-    "form": "alıyrum",
-    "target": "alıyorum",
-    "region": "karadeniz",
-    "provenance": "generated_morphology",
-    "review": "pending",
-    "auto": true
-  },
-  {
     "id": "norm-67",
     "form": "veriyom",
     "target": "veriyorum",
@@ -616,15 +553,6 @@
     "form": "veriyoz",
     "target": "veriyoruz",
     "region": "shared",
-    "provenance": "generated_morphology",
-    "review": "pending",
-    "auto": true
-  },
-  {
-    "id": "norm-70",
-    "form": "veriyrum",
-    "target": "veriyorum",
-    "region": "karadeniz",
     "provenance": "generated_morphology",
     "review": "pending",
     "auto": true
@@ -657,15 +585,6 @@
     "auto": true
   },
   {
-    "id": "norm-74",
-    "form": "biliyrum",
-    "target": "biliyorum",
-    "region": "karadeniz",
-    "provenance": "generated_morphology",
-    "review": "pending",
-    "auto": true
-  },
-  {
     "id": "norm-75",
     "form": "görüyom",
     "target": "görüyorum",
@@ -688,15 +607,6 @@
     "form": "görüyoz",
     "target": "görüyoruz",
     "region": "shared",
-    "provenance": "generated_morphology",
-    "review": "pending",
-    "auto": true
-  },
-  {
-    "id": "norm-78",
-    "form": "görüyrum",
-    "target": "görüyorum",
-    "region": "karadeniz",
     "provenance": "generated_morphology",
     "review": "pending",
     "auto": true
@@ -729,15 +639,6 @@
     "auto": true
   },
   {
-    "id": "norm-82",
-    "form": "seviyrum",
-    "target": "seviyorum",
-    "region": "karadeniz",
-    "provenance": "generated_morphology",
-    "review": "pending",
-    "auto": true
-  },
-  {
     "id": "norm-83",
     "form": "duruyom",
     "target": "duruyorum",
@@ -760,15 +661,6 @@
     "form": "duruyoz",
     "target": "duruyoruz",
     "region": "shared",
-    "provenance": "generated_morphology",
-    "review": "pending",
-    "auto": true
-  },
-  {
-    "id": "norm-86",
-    "form": "duruyrum",
-    "target": "duruyorum",
-    "region": "karadeniz",
     "provenance": "generated_morphology",
     "review": "pending",
     "auto": true
@@ -801,15 +693,6 @@
     "auto": true
   },
   {
-    "id": "norm-90",
-    "form": "konuşuyrum",
-    "target": "konuşuyorum",
-    "region": "karadeniz",
-    "provenance": "generated_morphology",
-    "review": "pending",
-    "auto": true
-  },
-  {
     "id": "norm-91",
     "form": "çalışıyom",
     "target": "çalışıyorum",
@@ -832,15 +715,6 @@
     "form": "çalışıyoz",
     "target": "çalışıyoruz",
     "region": "shared",
-    "provenance": "generated_morphology",
-    "review": "pending",
-    "auto": true
-  },
-  {
-    "id": "norm-94",
-    "form": "çalışıyrum",
-    "target": "çalışıyorum",
-    "region": "karadeniz",
     "provenance": "generated_morphology",
     "review": "pending",
     "auto": true
