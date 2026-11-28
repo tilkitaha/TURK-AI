@@ -1,4 +1,4 @@
-# Interview study guide
+# Technical learning guide
 1. Unicode: explain NFC and Turkish I/İ; add tests for IŞIK and decomposed characters.
 2. Rules: explain fullmatch vs search, named groups, integer bounds and why negation needs context. Add support for '07:30 için alarm ayarla' using tests first.
 3. ML: character n-grams, TF-IDF, logistic regression and abstention. Collect independent train/dev/test examples; tune only on dev.
