@@ -1,0 +1,50 @@
+[
+  {
+    "text": "sesi bi kıs",
+    "intent": "volume_down"
+  },
+  {
+    "text": "sesi bi aç",
+    "intent": "volume_up"
+  },
+  {
+    "text": "hele bi sesi kıs",
+    "intent": "volume_down"
+  },
+  {
+    "text": "hele bi sesi aç",
+    "intent": "volume_up"
+  },
+  {
+    "text": "wifi'yi bi aç",
+    "intent": "wifi_on"
+  },
+  {
+    "text": "wifi'yi bi kapat",
+    "intent": "wifi_off"
+  },
+  {
+    "text": "hele bi sesi kısma",
+    "intent": "clarify"
+  },
+  {
+    "text": "wifi aç veya kapat",
+    "intent": "clarify"
+  },
+  {
+    "text": "25:90 alarm kur",
+    "intent": "clarify"
+  },
+  {
+    "text": "sesi kıs",
+    "intent": "volume_down"
+  },
+  {
+    "text": "wifi aç",
+    "intent": "wifi_on"
+  },
+  {
+    "text": "nörüyon",
+    "intent": "clarify"
+  }
+]
