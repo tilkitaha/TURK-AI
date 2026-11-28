@@ -1,0 +1,102 @@
+[
+  {
+    "input": "Nörüyon gardaş?",
+    "expected": "Ne yapıyorsun kardeş?",
+    "provenance": "synthetic_development_check"
+  },
+  {
+    "input": "Haçan gelirsun?",
+    "expected": "Ne zaman gelirsin?",
+    "provenance": "synthetic_development_check"
+  },
+  {
+    "input": "Ben de geliyrum.",
+    "expected": "Ben de geliyorum.",
+    "provenance": "synthetic_development_check"
+  },
+  {
+    "input": "Gari eve gidiyom.",
+    "expected": "Artık eve gidiyorum.",
+    "provenance": "synthetic_development_check"
+  },
+  {
+    "input": "Yarın gelicem, merak etme.",
+    "expected": "Yarın geleceğim, merak etme.",
+    "provenance": "synthetic_development_check"
+  },
+  {
+    "input": "Ben bugün gelmiyom.",
+    "expected": "Ben bugün gelmiyorum.",
+    "provenance": "synthetic_development_check"
+  },
+  {
+    "input": "Nedisen sen?",
+    "expected": "Ne diyorsun sen?",
+    "provenance": "synthetic_development_check"
+  },
+  {
+    "input": "Burda seni bekliyom.",
+    "expected": "Burada seni bekliyorum.",
+    "provenance": "synthetic_development_check"
+  },
+  {
+    "input": "Saat 07:30'da gidiyom.",
+    "expected": "Saat 07:30'da gidiyorum.",
+    "provenance": "synthetic_development_check"
+  },
+  {
+    "input": "Ben de yapıyom, sen de bakıyon.",
+    "expected": "Ben de yapıyorum, sen de bakıyorsun.",
+    "provenance": "synthetic_development_check"
+  },
+  {
+    "input": "GELİYOM!",
+    "expected": "GELİYORUM!",
+    "provenance": "synthetic_development_check"
+  },
+  {
+    "input": "Ne zaman geliyorsun?",
+    "expected": "Ne zaman geliyorsun?",
+    "provenance": "synthetic_development_check"
+  },
+  {
+    "input": "Çimmek istiyom.",
+    "expected": "Çimmek istiyorum.",
+    "provenance": "synthetic_development_check"
+  },
+  {
+    "input": "Uşağum, ha bu ne?",
+    "expected": "Uşağum, bu ne?",
+    "provenance": "synthetic_development_check"
+  },
+  {
+    "input": "Ankara'ya gidiyom.",
+    "expected": "Ankara'ya gidiyorum.",
+    "provenance": "synthetic_development_check"
+  },
+  {
+    "input": "Gitmiycem!",
+    "expected": "Gitmeyeceğim!",
+    "provenance": "synthetic_development_check"
+  },
+  {
+    "input": "Gardaş, 3 tane alıyom.",
+    "expected": "Kardeş, 3 tane alıyorum.",
+    "provenance": "synthetic_development_check"
+  },
+  {
+    "input": "Ben seni görmüyom.",
+    "expected": "Ben seni görmüyorum.",
+    "provenance": "synthetic_development_check"
+  },
+  {
+    "input": "Şindi orda napıyon?",
+    "expected": "Şimdi orada ne yapıyorsun?",
+    "provenance": "synthetic_development_check"
+  },
+  {
+    "input": "Bilmiyom ama gelicez.",
+    "expected": "Bilmiyorum ama geleceğiz.",
+    "provenance": "synthetic_development_check"
+  }
+]
