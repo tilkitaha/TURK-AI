@@ -1,0 +1,284 @@
+{
+  "scope": "synthetic in-domain held-out frames, with authored challenge cases; lexical families overlap",
+  "train": 874,
+  "dev": 108,
+  "test": 126,
+  "learnedEntries": 108,
+  "suffixes": [
+    {
+      "from": "yom",
+      "to": "yorum",
+      "support": 36
+    },
+    {
+      "from": "yon",
+      "to": "yorsun",
+      "support": 36
+    },
+    {
+      "from": "yoz",
+      "to": "yoruz",
+      "support": 36
+    }
+  ],
+  "baseline": {
+    "n": 126,
+    "exact": 93,
+    "exactMatch": 0.7380952380952381,
+    "changed": 88,
+    "unchangedCorrect": 5,
+    "unchangedN": 5,
+    "review": 2,
+    "errors": [
+      {
+        "input": "Merak etme, ben çantayı taşıyom.",
+        "expected": "Merak etme, ben çantayı taşıyorum.",
+        "actual": "Merak etme, ben çantayı taşıyom."
+      },
+      {
+        "input": "Merak etme, sen çantayı taşıyon.",
+        "expected": "Merak etme, sen çantayı taşıyorsun.",
+        "actual": "Merak etme, sen çantayı taşıyon."
+      },
+      {
+        "input": "Merak etme, biz çantayı taşıyoz.",
+        "expected": "Merak etme, biz çantayı taşıyoruz.",
+        "actual": "Merak etme, biz çantayı taşıyoz."
+      },
+      {
+        "input": "Merak etme, ben odayı temizliyom.",
+        "expected": "Merak etme, ben odayı temizliyorum.",
+        "actual": "Merak etme, ben odayı temizliyom."
+      },
+      {
+        "input": "Merak etme, sen odayı temizliyon.",
+        "expected": "Merak etme, sen odayı temizliyorsun.",
+        "actual": "Merak etme, sen odayı temizliyon."
+      },
+      {
+        "input": "Merak etme, biz odayı temizliyoz.",
+        "expected": "Merak etme, biz odayı temizliyoruz.",
+        "actual": "Merak etme, biz odayı temizliyoz."
+      },
+      {
+        "input": "Merak etme, ben yemeği pişiriyom.",
+        "expected": "Merak etme, ben yemeği pişiriyorum.",
+        "actual": "Merak etme, ben yemeği pişiriyom."
+      },
+      {
+        "input": "Merak etme, sen yemeği pişiriyon.",
+        "expected": "Merak etme, sen yemeği pişiriyorsun.",
+        "actual": "Merak etme, sen yemeği pişiriyon."
+      },
+      {
+        "input": "Merak etme, biz yemeği pişiriyoz.",
+        "expected": "Merak etme, biz yemeği pişiriyoruz.",
+        "actual": "Merak etme, biz yemeği pişiriyoz."
+      },
+      {
+        "input": "Merak etme, ben filmi izliyom.",
+        "expected": "Merak etme, ben filmi izliyorum.",
+        "actual": "Merak etme, ben filmi izliyom."
+      },
+      {
+        "input": "Merak etme, sen filmi izliyon.",
+        "expected": "Merak etme, sen filmi izliyorsun.",
+        "actual": "Merak etme, sen filmi izliyon."
+      },
+      {
+        "input": "Merak etme, biz filmi izliyoz.",
+        "expected": "Merak etme, biz filmi izliyoruz.",
+        "actual": "Merak etme, biz filmi izliyoz."
+      },
+      {
+        "input": "Merak etme, ben anahtarı arıyom.",
+        "expected": "Merak etme, ben anahtarı arıyorum.",
+        "actual": "Merak etme, ben anahtarı arıyom."
+      },
+      {
+        "input": "Merak etme, sen anahtarı arıyon.",
+        "expected": "Merak etme, sen anahtarı arıyorsun.",
+        "actual": "Merak etme, sen anahtarı arıyon."
+      },
+      {
+        "input": "Merak etme, biz anahtarı arıyoz.",
+        "expected": "Merak etme, biz anahtarı arıyoruz.",
+        "actual": "Merak etme, biz anahtarı arıyoz."
+      },
+      {
+        "input": "Merak etme, ben Türkçe öğreniyom.",
+        "expected": "Merak etme, ben Türkçe öğreniyorum.",
+        "actual": "Merak etme, ben Türkçe öğreniyom."
+      },
+      {
+        "input": "Merak etme, sen Türkçe öğreniyon.",
+        "expected": "Merak etme, sen Türkçe öğreniyorsun.",
+        "actual": "Merak etme, sen Türkçe öğreniyon."
+      },
+      {
+        "input": "Merak etme, biz Türkçe öğreniyoz.",
+        "expected": "Merak etme, biz Türkçe öğreniyoruz.",
+        "actual": "Merak etme, biz Türkçe öğreniyoz."
+      },
+      {
+        "input": "Merak etme, ben konuyu anlıyom.",
+        "expected": "Merak etme, ben konuyu anlıyorum.",
+        "actual": "Merak etme, ben konuyu anlıyom."
+      },
+      {
+        "input": "Merak etme, sen konuyu anlıyon.",
+        "expected": "Merak etme, sen konuyu anlıyorsun.",
+        "actual": "Merak etme, sen konuyu anlıyon."
+      },
+      {
+        "input": "Merak etme, biz konuyu anlıyoz.",
+        "expected": "Merak etme, biz konuyu anlıyoruz.",
+        "actual": "Merak etme, biz konuyu anlıyoz."
+      },
+      {
+        "input": "Merak etme, ben eşyaları topluyom.",
+        "expected": "Merak etme, ben eşyaları topluyorum.",
+        "actual": "Merak etme, ben eşyaları topluyom."
+      },
+      {
+        "input": "Merak etme, sen eşyaları topluyon.",
+        "expected": "Merak etme, sen eşyaları topluyorsun.",
+        "actual": "Merak etme, sen eşyaları topluyon."
+      },
+      {
+        "input": "Merak etme, biz eşyaları topluyoz.",
+        "expected": "Merak etme, biz eşyaları topluyoruz.",
+        "actual": "Merak etme, biz eşyaları topluyoz."
+      },
+      {
+        "input": "Merak etme, ben bardakları yıkıyom.",
+        "expected": "Merak etme, ben bardakları yıkıyorum.",
+        "actual": "Merak etme, ben bardakları yıkıyom."
+      },
+      {
+        "input": "Merak etme, sen bardakları yıkıyon.",
+        "expected": "Merak etme, sen bardakları yıkıyorsun.",
+        "actual": "Merak etme, sen bardakları yıkıyon."
+      },
+      {
+        "input": "Merak etme, biz bardakları yıkıyoz.",
+        "expected": "Merak etme, biz bardakları yıkıyoruz.",
+        "actual": "Merak etme, biz bardakları yıkıyoz."
+      },
+      {
+        "input": "Merak etme, ben arabayı sürüyom.",
+        "expected": "Merak etme, ben arabayı sürüyorum.",
+        "actual": "Merak etme, ben arabayı sürüyom."
+      },
+      {
+        "input": "Merak etme, sen arabayı sürüyon.",
+        "expected": "Merak etme, sen arabayı sürüyorsun.",
+        "actual": "Merak etme, sen arabayı sürüyon."
+      },
+      {
+        "input": "Merak etme, biz arabayı sürüyoz.",
+        "expected": "Merak etme, biz arabayı sürüyoruz.",
+        "actual": "Merak etme, biz arabayı sürüyoz."
+      },
+      {
+        "input": "Bu akşam yüzüyom.",
+        "expected": "Bu akşam yüzüyorum.",
+        "actual": "Bu akşam yüzüyom."
+      },
+      {
+        "input": "Yeni bir şarkı besteliyom.",
+        "expected": "Yeni bir şarkı besteliyorum.",
+        "actual": "Yeni bir şarkı besteliyom."
+      },
+      {
+        "input": "Yarın seni arayacam.",
+        "expected": "Yarın seni arayacağım.",
+        "actual": "Yarın seni arayacam."
+      }
+    ]
+  },
+  "hybrid": {
+    "n": 126,
+    "exact": 123,
+    "exactMatch": 0.9761904761904762,
+    "changed": 118,
+    "unchangedCorrect": 5,
+    "unchangedN": 5,
+    "review": 4,
+    "errors": [
+      {
+        "input": "Bu akşam yüzüyom.",
+        "expected": "Bu akşam yüzüyorum.",
+        "actual": "Bu akşam yüzüyom."
+      },
+      {
+        "input": "Yeni bir şarkı besteliyom.",
+        "expected": "Yeni bir şarkı besteliyorum.",
+        "actual": "Yeni bir şarkı besteliyom."
+      },
+      {
+        "input": "Yarın seni arayacam.",
+        "expected": "Yarın seni arayacağım.",
+        "actual": "Yarın seni arayacam."
+      }
+    ]
+  },
+  "productive": {
+    "n": 126,
+    "exact": 125,
+    "exactMatch": 0.9920634920634921,
+    "changed": 120,
+    "unchangedCorrect": 5,
+    "unchangedN": 5,
+    "review": 2,
+    "errors": [
+      {
+        "input": "Yarın seni arayacam.",
+        "expected": "Yarın seni arayacağım.",
+        "actual": "Yarın seni arayacam."
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "URL preserved",
+      "passed": true
+    },
+    {
+      "name": "Email preserved",
+      "passed": true
+    },
+    {
+      "name": "Negation",
+      "passed": true
+    },
+    {
+      "name": "Time",
+      "passed": true
+    },
+    {
+      "name": "New learned word",
+      "passed": true
+    },
+    {
+      "name": "Unseen conservative",
+      "passed": true
+    },
+    {
+      "name": "Unseen productive",
+      "passed": true
+    },
+    {
+      "name": "Ambiguity",
+      "passed": true
+    },
+    {
+      "name": "Standard unchanged",
+      "passed": true
+    },
+    {
+      "name": "Code preserved",
+      "passed": true
+    }
+  ]
+}
