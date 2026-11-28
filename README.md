@@ -32,3 +32,6 @@ See [study guide](docs/STUDY.md) for exercises. Next milestones: independent nat
 
 ## Cultural intelligence experiment
 The consent-first response layer supports explicit Turkish/US English/UK English locale, tone and response length. Optional broad region suggests a locale but never determines personality, ethnicity or dialect. Preferences do not modify intent or extracted slots and are not passed to the LLM. Eight additional offline tests have been authored; remote execution is not yet verified. See [research protocol](docs/CULTURAL_ADAPTATION.md). Regional vocabulary learning and persistent preference history remain future work.
+
+## Regional demo
+Run `streamlit run app.py` and choose a self-described variety and a colloquial example. Confirm the proposed normalization to compare semantic results. The interface also includes a synthetic coverage benchmark and research protocol. Run `python evaluate_regional.py` to reproduce the coverage comparison. This is a dictionary-based integration demonstration, not a trained regional classifier. Nine integration tests have been authored; execution and browser deployment are not yet verified.
